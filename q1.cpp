@@ -12,9 +12,7 @@ int main(){
             c=a+b;
             a=b;
             b=c;
-        
         }
-    
     cout<<s;
     
     return 0;

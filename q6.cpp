@@ -12,7 +12,7 @@ bool isdevisable(long long n){
 
 
 int main(){
-    int numb=2520;
+    int numb=0;
     int i=2;
     while (i>1){
         if( isdevisable(i)){
